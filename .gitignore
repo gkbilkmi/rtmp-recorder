@@ -1,0 +1,22 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+_build_venv/
+
+# PyInstaller
+build/
+dist/
+
+# Runtime data
+rtmp_recorder_config.json
+recordings/
+
+# IDE & OS
+.vscode/
+.idea/
+*.swp
+Thumbs.db
+Desktop.ini
